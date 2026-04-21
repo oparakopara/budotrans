@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BudoTrans – Hurtownia Części do Ciężarówek TIR | Ruda Strawczyńska</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<!-- SVG SPRITE -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+  <symbol id="icon-truck" viewBox="0 0 48 48" fill="none">
+    <rect x="2" y="14" width="28" height="22" rx="3" stroke="currentColor" stroke-width="2.5"/>
+    <path d="M30 20h8l6 8v8H30V20z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="10" cy="38" r="4" stroke="currentColor" stroke-width="2.5"/>
+    <circle cx="22" cy="38" r="4" stroke="currentColor" stroke-width="2.5"/>
+    <circle cx="38" cy="38" r="4" stroke="currentColor" stroke-width="2.5"/>
+    <line x1="2" y1="26" x2="30" y2="26" stroke="currentColor" stroke-width="2"/>
+  </symbol>
+  <symbol id="icon-brake" viewBox="0 0 48 48" fill="none">
+    <circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2.5"/>
+    <circle cx="24" cy="24" r="8" stroke="currentColor" stroke-width="2.5"/>
+    <path d="M24 6v6M24 36v6M6 24h6M36 24h6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M13 13l4 4M31 31l4 4M13 35l4-4M31 17l4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="icon-spring" viewBox="0 0 48 48" fill="none">
+    <path d="M14 8h20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M14 40h20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M14 8v4l20 4v4L14 24v4l20 4v4L14 40" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="icon-tire" viewBox="0 0 48 48" fill="none">
+    <circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2.5"/>
+    <circle cx="24" cy="24" r="9" stroke="currentColor" stroke-width="2.5"/>
+    <circle cx="24" cy="24" r="3" fill="currentColor"/>
+    <path d="M24 6v6M24 36v6M6 24h6M36 24h6M10.1 10.1l4.2 4.2M33.7 33.7l4.2 4.2M10.1 37.9l4.2-4.2M33.7 14.3l4.2-4.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="icon-trailer" viewBox="0 0 48 48" fill="none">
+    <rect x="4" y="14" width="38" height="22" rx="2" stroke="currentColor" stroke-width="2.5"/>
+    <circle cx="12" cy="38" r="4" stroke="currentColor" stroke-width="2.5"/>
+    <circle cx="36" cy="38" r="4" stroke="currentColor" stroke-width="2.5"/>
+    <path d="M42 24h4" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M10 14V10M24 14V10M38 14V10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="icon-building" viewBox="0 0 48 48" fill="none">
+    <rect x="6" y="18" width="36" height="26" rx="2" stroke="currentColor" stroke-width="2.5"/>
+    <path d="M2 20L24 4l22 16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="18" y="30" width="12" height="14" rx="1" stroke="currentColor" stroke-width="2"/>
+    <rect x="10" y="24" width="6" height="6" rx="1" stroke="currentColor" stroke-width="2"/>
+    <rect x="32" y="24" width="6" height="6" rx="1" stroke="currentColor" stroke-width="2"/>
+  </symbol>
+  <symbol id="icon-shield" viewBox="0 0 48 48" fill="none">
+    <path d="M24 4L8 10v14c0 10 7 18 16 20 9-2 16-10 16-20V10L24 4z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M16 24l6 6 10-12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="icon-rocket" viewBox="0 0 48 48" fill="none">
+    <path d="M24 4c0 0 12 4 12 18v8l-12 14L12 30v-8C12 8 24 4 24 4z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="24" cy="20" r="4" stroke="currentColor" stroke-width="2"/>
+    <path d="M12 30l-6 6M36 30l6 6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="icon-chat" viewBox="0 0 48 48" fill="none">
+    <path d="M4 8h28a2 2 0 012 2v16a2 2 0 01-2 2H16l-8 8V28H6a2 2 0 01-2-2V10a2 2 0 012-2z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M34 14h8a2 2 0 012 2v12a2 2 0 01-2 2h-2v6l-6-6" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="icon-price" viewBox="0 0 48 48" fill="none">
+    <path d="M26 4H14a2 2 0 00-2 2v12l18 18 16-16L26 4z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="16" cy="16" r="2.5" fill="currentColor"/>
+    <path d="M4 28l16 16 4-4" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="icon-phone" viewBox="0 0 48 48" fill="none">
+    <path d="M14 4h8l4 10-5 3a22 22 0 0010 10l3-5 10 4v8c0 2-2 4-4 4C16 38 10 22 10 8c0-2 2-4 4-4z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="icon-mail" viewBox="0 0 48 48" fill="none">
+    <rect x="4" y="10" width="40" height="28" rx="3" stroke="currentColor" stroke-width="2.5"/>
+    <path d="M4 14l20 14L44 14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="icon-pin" viewBox="0 0 48 48" fill="none">
+    <path d="M24 4C16.3 4 10 10.3 10 18c0 10 14 26 14 26s14-16 14-26c0-7.7-6.3-14-14-14z" stroke="currentColor" stroke-width="2.5"/>
+    <circle cx="24" cy="18" r="5" stroke="currentColor" stroke-width="2.5"/>
+  </symbol>
+  <symbol id="icon-clock" viewBox="0 0 48 48" fill="none">
+    <circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2.5"/>
+    <path d="M24 12v12l8 5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">
+        <img src="logo.png" alt="BudoTrans logo" class="logo-img" />
+      </a>
+      <nav class="nav-links">
+        <a href="#oferta">Oferta</a>
+        <a href="#marki">Marki</a>
+        <a href="#dlaczego">O nas</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+      <a href="#kontakt" class="btn btn-primary nav-cta">Zapytaj o część</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#oferta">Oferta</a>
+      <a href="#marki">Marki</a>
+      <a href="#dlaczego">O nas</a>
+      <a href="#kontakt">Kontakt</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg-img">
+      <img src="https://www.budotrans.com.pl/images/design/35-lat-razem.png" alt="BudoTrans – 35 lat z wami" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="container hero-content">
+      <div class="hero-label">Hurtownia części TIR — od 1991 roku</div>
+      <h1>Części do ciężarówek<br /><span>w jednym miejscu</span></h1>
+      <p>Nowe i używane części zamienne do ciężarówek i naczep marek DAF, Iveco, MAN, Mercedes, Renault, Scania, Volvo. Fachowe doradztwo i konkurencyjne ceny.</p>
+      <div class="hero-actions">
+        <a href="#oferta" class="btn btn-primary btn-lg">Zobacz ofertę</a>
+        <a href="#kontakt" class="btn btn-outline btn-lg">Skontaktuj się</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>1991</strong><span>rok założenia</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>od 1999</strong><span>sprzedaż części</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>7 marek</strong><span>ciężarówek</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFERTA -->
+  <section class="section" id="oferta">
+    <div class="container">
+      <div class="section-header centered">
+        <div class="section-label">Asortyment</div>
+        <h2>Nasza oferta</h2>
+        <p>Nowe i używane części zamienne do ciężarówek i naczep oraz market budowlany</p>
+      </div>
+      <div class="cards-grid">
+        <div class="card">
+          <a href="czesci-ciezarowki.html">
+            <div class="card-icon-svg"><svg width="36" height="36"><use href="#icon-truck"/></svg></div>
+            <h3>Części zamienne do ciężarówek</h3>
+            <p>Nowe i używane części do ciężarówek DAF, Iveco, MAN, Mercedes, Renault, Scania, Volvo.</p>
+            <span class="card-link">Zobacz ofertę →</span>
+          </a>
+        </div>
+        <div class="card">
+          <a href="czesci-naczep.html">
+            <div class="card-icon-svg"><svg width="36" height="36"><use href="#icon-trailer"/></svg></div>
+            <h3>Części zamienne do naczep</h3>
+            <p>Nowe i używane części do naczep – osie, zawieszenia, hamulce, poduszki powietrzne.</p>
+            <span class="card-link">Zobacz ofertę →</span>
+          </a>
+        </div>
+        <div class="card">
+          <a href="resory-ciezarowki.html">
+            <div class="card-icon-svg"><svg width="36" height="36"><use href="#icon-spring"/></svg></div>
+            <h3>Resory do ciężarówek</h3>
+            <p>Resory i pióra resorowe do ciężarówek – nowe i regenerowane, wszystkie marki.</p>
+            <span class="card-link">Zobacz ofertę →</span>
+          </a>
+        </div>
+        <div class="card">
+          <a href="resory-naczep.html">
+            <div class="card-icon-svg"><svg width="36" height="36"><use href="#icon-spring"/></svg></div>
+            <h3>Resory do naczep</h3>
+            <p>Resory i elementy zawieszenia do naczep – Schmitz, Krone, Wielton i inne.</p>
+            <span class="card-link">Zobacz ofertę →</span>
+          </a>
+        </div>
+        <div class="card">
+          <a href="opony-felgi.html">
+            <div class="card-icon-svg"><svg width="36" height="36"><use href="#icon-tire"/></svg></div>
+            <h3>Opony i felgi</h3>
+            <p>Opony i felgi do ciężarówek i naczep – nowe i używane, szeroki wybór rozmiarów.</p>
+            <span class="card-link">Zobacz ofertę →</span>
+          </a>
+        </div>
+        <div class="card">
+          <a href="inne.html">
+            <div class="card-icon-svg"><svg width="36" height="36"><use href="#icon-building"/></svg></div>
+            <h3>Inne i market budowlany</h3>
+            <p>Używane ciągniki siodłowe, naczepy, oleje silnikowe oraz asortyment budowlany.</p>
+            <span class="card-link">Zobacz ofertę →</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARKI -->
+  <section class="section section-dark" id="marki">
+    <div class="container">
+      <div class="section-header centered">
+        <div class="section-label">Marki</div>
+        <h2>Obsługiwane marki</h2>
+        <p>Części zamienne do wszystkich popularnych marek ciężarówek</p>
+      </div>
+      <div class="brands-grid">
+        <a href="czesci-volvo.html" class="brand-pill">Volvo</a>
+        <a href="czesci-scania.html" class="brand-pill">Scania</a>
+        <a href="czesci-man.html" class="brand-pill">MAN</a>
+        <a href="czesci-mercedes.html" class="brand-pill">Mercedes-Benz</a>
+        <a href="czesci-daf.html" class="brand-pill">DAF</a>
+        <a href="czesci-iveco.html" class="brand-pill">Iveco</a>
+        <a href="czesci-renault.html" class="brand-pill">Renault Trucks</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- O FIRMIE -->
+  <section class="section" id="dlaczego">
+    <div class="container">
+      <div class="section-label">O firmie</div>
+      <h2>Działamy od 1991 roku</h2>
+      <p class="about-lead">Firma BUDOTRANS powstała w 1991 roku. Początkowo świadczyliśmy usługi transportowe, a od 1999 roku zajmujemy się sprzedażą części zamiennych do ciężarówek. Jesteśmy uczestnikiem programu <strong>Rzetelna Firma</strong>.</p>
+      <div class="features-grid">
+        <div class="feature">
+          <div class="feature-icon-svg"><svg width="32" height="32"><use href="#icon-shield"/></svg></div>
+          <h4>Oryginalne części</h4>
+          <p>Nowe i używane części zamienne od sprawdzonych dostawców – gwarancja jakości.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon-svg"><svg width="32" height="32"><use href="#icon-rocket"/></svg></div>
+          <h4>Szybka realizacja</h4>
+          <p>Duży stan magazynowy – większość zamówień realizujemy od ręki.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon-svg"><svg width="32" height="32"><use href="#icon-chat"/></svg></div>
+          <h4>Fachowe doradztwo</h4>
+          <p>Wieloletnie doświadczenie i znajomość branży – pomożemy dobrać właściwą część.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon-svg"><svg width="32" height="32"><use href="#icon-price"/></svg></div>
+          <h4>Konkurencyjne ceny</h4>
+          <p>Hurtowe ceny dla firm transportowych i klientów indywidualnych.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="container cta-inner">
+      <div>
+        <h2>Nie możesz znaleźć potrzebnej części?</h2>
+        <p>Zadzwoń lub napisz – pomożemy Ci ją znaleźć w najlepszej cenie.</p>
+      </div>
+      <a href="#kontakt" class="btn btn-white btn-lg">Zapytaj teraz</a>
+    </div>
+  </section>
+
+  <!-- KONTAKT -->
+  <section class="section" id="kontakt">
+    <div class="container">
+      <div class="section-header centered">
+        <div class="section-label">Kontakt</div>
+        <h2>Skontaktuj się z nami</h2>
+        <p>Zapraszamy do kontaktu telefonicznego i mailowego</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+
+          <div class="contact-item">
+            <div class="contact-icon-svg"><svg width="24" height="24"><use href="#icon-phone"/></svg></div>
+            <div>
+              <strong>Części nowe, sklep, resory</strong>
+              <a href="tel:+48605312939">+48 605 312 939</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon-svg"><svg width="24" height="24"><use href="#icon-phone"/></svg></div>
+            <div>
+              <strong>Części używane / Allegro</strong>
+              <a href="tel:+48605955723">+48 605 955 723</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon-svg"><svg width="24" height="24"><use href="#icon-phone"/></svg></div>
+            <div>
+              <strong>Samochody ciężarowe</strong>
+              <a href="tel:+48605312723">+48 605 312 723</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon-svg"><svg width="24" height="24"><use href="#icon-phone"/></svg></div>
+            <div>
+              <strong>Market budowlany</strong>
+              <a href="tel:+48413038024">41 303 80 24</a>
+              <a href="tel:+48605312313">+48 605 312 313</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon-svg"><svg width="24" height="24"><use href="#icon-mail"/></svg></div>
+            <div>
+              <strong>E-mail</strong>
+              <a href="mailto:biuro@budotrans.com.pl">biuro@budotrans.com.pl</a>
+              <a href="mailto:info@budotrans.com.pl">info@budotrans.com.pl</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon-svg"><svg width="24" height="24"><use href="#icon-pin"/></svg></div>
+            <div>
+              <strong>Adres</strong>
+              <span>ul. Częstochowska 13</span>
+              <span>26-067 Ruda Strawczyńska</span>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon-svg"><svg width="24" height="24"><use href="#icon-clock"/></svg></div>
+            <div>
+              <strong>Tel./fax</strong>
+              <a href="tel:+48413038023">+48 (41) 303 80 23</a>
+            </div>
+          </div>
+
+        </div>
+        <form class="contact-form" onsubmit="handleSubmit(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Imię i nazwisko</label>
+              <input type="text" placeholder="Jan Kowalski" required />
+            </div>
+            <div class="form-group">
+              <label>Telefon</label>
+              <input type="tel" placeholder="+48 000 000 000" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>E-mail</label>
+            <input type="email" placeholder="jan@firma.pl" required />
+          </div>
+          <div class="form-group">
+            <label>Marka i model pojazdu</label>
+            <input type="text" placeholder="np. Volvo FH 2018" />
+          </div>
+          <div class="form-group">
+            <label>Wiadomość</label>
+            <textarea rows="4" placeholder="Opisz jakiej części szukasz..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg btn-full">Wyślij zapytanie</button>
+          <div class="form-success" id="formSuccess">Wiadomość wysłana! Odezwiemy się wkrótce.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <img src="logo.png" alt="BudoTrans logo" class="footer-logo-img" />
+        <p>Hurtownia części do ciężarówek TIR<br/>ul. Częstochowska 13, Ruda Strawczyńska</p>
+      </div>
+      <div class="footer-links">
+        <a href="#oferta">Oferta</a>
+        <a href="#marki">Marki</a>
+        <a href="#dlaczego">O nas</a>
+        <a href="#kontakt">Kontakt</a>
+      </div>
+      <div class="footer-social">
+        <a href="https://www.facebook.com/people/BUDOTRANS-CZ%C4%98%C5%9ACI-TIR/100064352071286/" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://allegro.pl/uzytkownik/ELOlooz" target="_blank" rel="noopener">Allegro</a>
+        <a href="https://ciezarowki-ruda.otomoto.pl/" target="_blank" rel="noopener">Otomoto</a>
+        <a href="https://autoline.com.pl/budotrans-spares/" target="_blank" rel="noopener">Autoline</a>
+      </div>
+      <p class="footer-copy">© 2026 BudoTrans – JAN ŁAKOMIEC Przedsiębiorstwo Wielobranżowe "BUDOTRANS". Wszelkie prawa zastrzeżone.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

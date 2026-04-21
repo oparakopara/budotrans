@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Market budowlany – BudoTrans</title>
+  <link rel="stylesheet" href="style.css" /><link rel="stylesheet" href="subpage.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo"><img src="logo.png" alt="BudoTrans" class="logo-img" /></a>
+      <nav class="nav-links"><a href="index.html#oferta">Oferta</a><a href="index.html#marki">Marki</a><a href="index.html#dlaczego">O nas</a><a href="index.html#kontakt">Kontakt</a></nav>
+      <a href="index.html#kontakt" class="btn btn-primary nav-cta">Zapytaj o część</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu"><a href="index.html#oferta">Oferta</a><a href="index.html#marki">Marki</a><a href="index.html#dlaczego">O nas</a><a href="index.html#kontakt">Kontakt</a></div>
+  </header>
+
+  <section class="subpage-hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Strona główna</a> / Market budowlany</div>
+      <h1>Market budowlany<br /><span>Budotrans Kielce</span></h1>
+      <p>Pełen wachlarz artykułów dla domu i ogrodu – materiały budowlane, wykończeniowe, elektryczne, elektronarzędzia i artykuły sezonowe. Wszystko w jednym miejscu.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container brand-contact-layout">
+      <div class="brand-info">
+        <div class="section-label">Kontakt z marketem</div>
+        <h2>Zadzwoń lub odwiedź nas</h2>
+        <p>Budotrans oferuje artykuły z branży budowlanej, wykończeniowo-dekoracyjnej, wyposażenia łazienki i kuchni, elektryczno-oświetleniowej, metalowej, elektronarzędzi oraz artykułów sezonowych i pielęgnacji ogrodu.</p>
+        <p style="color:var(--text-muted);font-size:0.88rem;margin-top:12px">Dysponujemy samochodami dostawczymi – możliwość dostawy pod wskazany adres. Zamówienia można składać telefonicznie.</p>
+        <div class="brand-phones">
+          <a href="tel:+48413038024" class="brand-phone-item"><span class="brand-phone-label">Market budowlany – tel.</span><span class="brand-phone-number">41 303 80 24</span></a>
+          <a href="tel:+48605312313" class="brand-phone-item"><span class="brand-phone-label">Market budowlany – kom.</span><span class="brand-phone-number">+48 605 312 313</span></a>
+          <a href="mailto:wojciech.budotrans@gmail.com" class="brand-phone-item"><span class="brand-phone-label">E-mail</span><span class="brand-phone-number">wojciech.budotrans@gmail.com</span></a>
+          <div class="brand-phone-item" style="cursor:default">
+            <span class="brand-phone-label">Godziny otwarcia</span>
+            <span class="brand-phone-number" style="font-size:0.9rem;font-weight:600">Pon–Pt: 07:00–18:00</span>
+            <span style="color:var(--text-muted);font-size:0.85rem">Sobota: 07:00–15:00</span>
+          </div>
+        </div>
+      </div>
+      <div class="brand-form-wrap">
+        <form class="contact-form" onsubmit="handleSubmit(event)">
+          <div class="form-row">
+            <div class="form-group"><label>Imię i nazwisko</label><input type="text" placeholder="Jan Kowalski" required /></div>
+            <div class="form-group"><label>Telefon</label><input type="tel" placeholder="+48 000 000 000" /></div>
+          </div>
+          <div class="form-group"><label>E-mail</label><input type="email" placeholder="jan@firma.pl" required /></div>
+          <div class="form-group"><label>Wiadomość</label><textarea rows="5" placeholder="Czego szukasz? Możemy też dostarczyć zamówienie pod wskazany adres." required></textarea></div>
+          <button type="submit" class="btn btn-primary btn-lg btn-full">Wyślij zapytanie</button>
+          <div class="form-success" id="formSuccess">Wiadomość wysłana! Odezwiemy się wkrótce.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo"><img src="logo.png" alt="BudoTrans" class="footer-logo-img" /><p>Hurtownia części do ciężarówek TIR<br/>ul. Częstochowska 13, Ruda Strawczyńska</p></div>
+      <div class="footer-links"><a href="index.html#oferta">Oferta</a><a href="index.html#marki">Marki</a><a href="index.html#dlaczego">O nas</a><a href="index.html#kontakt">Kontakt</a></div>
+      <p class="footer-copy">© 2026 BudoTrans. Wszelkie prawa zastrzeżone.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

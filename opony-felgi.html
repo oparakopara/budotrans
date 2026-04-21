@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Opony i felgi – BudoTrans</title>
+  <link rel="stylesheet" href="style.css" /><link rel="stylesheet" href="subpage.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo"><img src="logo.png" alt="BudoTrans" class="logo-img" /></a>
+      <nav class="nav-links"><a href="index.html#oferta">Oferta</a><a href="index.html#marki">Marki</a><a href="index.html#dlaczego">O nas</a><a href="index.html#kontakt">Kontakt</a></nav>
+      <a href="index.html#kontakt" class="btn btn-primary nav-cta">Zapytaj o część</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu"><a href="index.html#oferta">Oferta</a><a href="index.html#marki">Marki</a><a href="index.html#dlaczego">O nas</a><a href="index.html#kontakt">Kontakt</a></div>
+  </header>
+
+  <section class="subpage-hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Strona główna</a> / Opony i felgi</div>
+      <h1>Opony i felgi<br /><span>do ciężarówek i naczep</span></h1>
+      <p>Oryginalne opony i felgi aluminiowe od renomowanych producentów. Nasze produkty posiadają niezbędne certyfikaty i homologacje.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container brand-contact-layout">
+      <div class="brand-info">
+        <div class="section-label">Zapytaj o opony lub felgi</div>
+        <h2>Zadzwoń lub napisz</h2>
+        <p>W sprzedaży mamy oryginalne opony i felgi aluminiowe od renomowanych producentów. Sprawdź nasze aukcje na Allegro lub skontaktuj się bezpośrednio.</p>
+        <div class="allegro-links">
+          <a href="https://allegro.pl/uzytkownik/ELOlooz/opony-i-felgi-opony-257687" target="_blank" rel="noopener" class="allegro-link">Opony na Allegro →</a>
+          <a href="https://allegro.pl/uzytkownik/ELOlooz/opony-i-felgi-felgi-257708" target="_blank" rel="noopener" class="allegro-link">Felgi na Allegro →</a>
+        </div>
+        <div class="brand-phones">
+          <a href="tel:+48605955723" class="brand-phone-item"><span class="brand-phone-label">Części używane / Allegro</span><span class="brand-phone-number">+48 605 955 723</span></a>
+          <a href="mailto:biuro@budotrans.com.pl" class="brand-phone-item"><span class="brand-phone-label">E-mail</span><span class="brand-phone-number">biuro@budotrans.com.pl</span></a>
+        </div>
+      </div>
+      <div class="brand-form-wrap">
+        <form class="contact-form" onsubmit="handleSubmit(event)">
+          <div class="form-row">
+            <div class="form-group"><label>Imię i nazwisko</label><input type="text" placeholder="Jan Kowalski" required /></div>
+            <div class="form-group"><label>Telefon</label><input type="tel" placeholder="+48 000 000 000" /></div>
+          </div>
+          <div class="form-group"><label>E-mail</label><input type="email" placeholder="jan@firma.pl" required /></div>
+          <div class="form-group"><label>Rozmiar opony / felgi</label><input type="text" placeholder="np. 315/80 R22.5" /></div>
+          <div class="form-group"><label>Wiadomość</label><textarea rows="4" placeholder="Opisz czego szukasz – ilość, typ, itp." required></textarea></div>
+          <button type="submit" class="btn btn-primary btn-lg btn-full">Wyślij zapytanie</button>
+          <div class="form-success" id="formSuccess">Wiadomość wysłana! Odezwiemy się wkrótce.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo"><img src="logo.png" alt="BudoTrans" class="footer-logo-img" /><p>Hurtownia części do ciężarówek TIR<br/>ul. Częstochowska 13, Ruda Strawczyńska</p></div>
+      <div class="footer-links"><a href="index.html#oferta">Oferta</a><a href="index.html#marki">Marki</a><a href="index.html#dlaczego">O nas</a><a href="index.html#kontakt">Kontakt</a></div>
+      <p class="footer-copy">© 2026 BudoTrans. Wszelkie prawa zastrzeżone.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

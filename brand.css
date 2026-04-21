@@ -1,0 +1,142 @@
+/* ===== BRAND HERO ===== */
+.brand-hero {
+  position: relative;
+  min-height: 420px;
+  display: flex;
+  align-items: center;
+  padding-top: 64px;
+  overflow: hidden;
+}
+.brand-hero-img { position: absolute; inset: 0; }
+.brand-hero-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 40%;
+  filter: brightness(0.25);
+}
+.brand-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(17,17,17,0.92) 50%, transparent 100%);
+}
+.brand-hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 56px 24px;
+  max-width: 620px;
+}
+.brand-logo-badge {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--primary);
+  margin-bottom: 14px;
+}
+.brand-hero-content h1 {
+  font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+  font-weight: 800;
+  line-height: 1.12;
+  color: #fff;
+  margin-bottom: 14px;
+}
+.brand-hero-content h1 span { color: var(--primary); }
+.brand-hero-content p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin-bottom: 24px;
+  max-width: 480px;
+  line-height: 1.7;
+}
+
+/* ===== MODELS STRIP ===== */
+.models-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+}
+.model-badge {
+  background: var(--dark-3);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  padding: 8px 18px;
+  border-radius: var(--radius);
+  font-weight: 600;
+  font-size: 0.85rem;
+  transition: color 0.15s, border-color 0.15s;
+}
+.model-badge:hover { color: var(--primary); border-color: var(--primary); }
+
+/* ===== BRAND PARTS GRID ===== */
+.brand-parts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  margin-bottom: 48px;
+}
+.brand-part-card {
+  background: var(--card-bg);
+  padding: 24px;
+  transition: background 0.15s;
+}
+.brand-part-card:hover { background: #1f1f1f; }
+.brand-part-body h3 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+.brand-part-body ul {
+  list-style: none;
+  margin-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.brand-part-body ul li {
+  color: var(--text-muted);
+  font-size: 0.84rem;
+  padding-left: 14px;
+  position: relative;
+  line-height: 1.5;
+}
+.brand-part-body ul li::before {
+  content: '—';
+  position: absolute;
+  left: 0;
+  color: var(--primary);
+  font-size: 0.7rem;
+  top: 3px;
+}
+
+/* ===== OTHER BRANDS ===== */
+.other-brands-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+}
+.other-brand-card {
+  background: var(--dark-3);
+  border: 1px solid var(--border);
+  padding: 10px 22px;
+  border-radius: var(--radius);
+  font-weight: 600;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  transition: color 0.15s, border-color 0.15s;
+}
+.other-brand-card:hover { color: var(--primary); border-color: var(--primary); }
+
+@media (max-width: 700px) {
+  .brand-parts-grid { grid-template-columns: 1fr; }
+  .brand-hero { min-height: 360px; }
+}

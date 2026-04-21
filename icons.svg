@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+
+  <!-- TRUCK / LOGO icon -->
+  <symbol id="icon-truck" viewBox="0 0 48 48" fill="none">
+    <rect x="2" y="14" width="28" height="22" rx="3" stroke="currentColor" stroke-width="2.5"/>
+    <path d="M30 20h8l6 8v8H30V20z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="10" cy="38" r="4" stroke="currentColor" stroke-width="2.5"/>
+    <circle cx="22" cy="38" r="4" stroke="currentColor" stroke-width="2.5"/>
+    <circle cx="38" cy="38" r="4" stroke="currentColor" stroke-width="2.5"/>
+    <line x1="2" y1="26" x2="30" y2="26" stroke="currentColor" stroke-width="2"/>
+  </symbol>
+
+  <!-- BRAKE / hamulce -->
+  <symbol id="icon-brake" viewBox="0 0 48 48" fill="none">
+    <circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2.5"/>
+    <circle cx="24" cy="24" r="8" stroke="currentColor" stroke-width="2.5"/>
+    <path d="M24 6v6M24 36v6M6 24h6M36 24h6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M13 13l4 4M31 31l4 4M13 35l4-4M31 17l4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+
+  <!-- ENGINE / silnik -->
+  <symbol id="icon-engine" viewBox="0 0 48 48" fill="none">
+    <rect x="12" y="16" width="24" height="18" rx="2" stroke="currentColor" stroke-width="2.5"/>
+    <path d="M12 22H6M12 28H6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M36 22h6M36 28h6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M18 16v-5h12v5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M20 34v5h8v-5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="20" y="21" width="8" height="8" rx="1" stroke="currentColor" stroke-width="2"/>
+  </symbol>
+
+  <!-- SUSPENSION / zawieszenie -->
+  <symbol id="icon-suspension" viewBox="0 0 48 48" fill="none">
+    <circle cx="10" cy="38" r="6" stroke="currentColor" stroke-width="2.5"/>
+    <circle cx="38" cy="38" r="6" stroke="currentColor" stroke-width="2.5"/>
+    <path d="M10 32V20l8-8h12l8 8v12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M18 20v8M30 20v8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M16 12h16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+  </symbol>
+
+  <!-- SPRING / resor -->
+  <symbol id="icon-spring" viewBox="0 0 48 48" fill="none">
+    <path d="M14 8h20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M14 40h20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M14 8v4l20 4v4L14 24v4l20 4v4L14 40" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+
+  <!-- TIRE / opona -->
+  <symbol id="icon-tire" viewBox="0 0 48 48" fill="none">
+    <circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2.5"/>
+    <circle cx="24" cy="24" r="9" stroke="currentColor" stroke-width="2.5"/>
+    <circle cx="24" cy="24" r="3" fill="currentColor"/>
+    <path d="M24 6v6M24 36v6M6 24h6M36 24h6M10.1 10.1l4.2 4.2M33.7 33.7l4.2 4.2M10.1 37.9l4.2-4.2M33.7 14.3l4.2-4.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+
+  <!-- CABIN / kabina -->
+  <symbol id="icon-cabin" viewBox="0 0 48 48" fill="none">
+    <path d="M4 34V20l8-10h24l8 10v14H4z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M12 10v10h24V10" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+    <rect x="14" y="14" width="8" height="6" rx="1" stroke="currentColor" stroke-width="2"/>
+    <rect x="26" y="14" width="8" height="6" rx="1" stroke="currentColor" stroke-width="2"/>
+    <path d="M4 34h40" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M18 34v6M30 34v6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+
+  <!-- ELECTRIC / elektryka -->
+  <symbol id="icon-electric" viewBox="0 0 48 48" fill="none">
+    <path d="M28 4L14 26h12l-6 18L40 22H28L34 4z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  </symbol>
+
+  <!-- GEARBOX / skrzynia biegów -->
+  <symbol id="icon-gearbox" viewBox="0 0 48 48" fill="none">
+    <circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="2.5"/>
+    <circle cx="36" cy="12" r="5" stroke="currentColor" stroke-width="2.5"/>
+    <circle cx="12" cy="36" r="5" stroke="currentColor" stroke-width="2.5"/>
+    <circle cx="36" cy="36" r="5" stroke="currentColor" stroke-width="2.5"/>
+    <circle cx="24" cy="24" r="5" stroke="currentColor" stroke-width="2.5"/>
+    <path d="M17 12h12M12 17v12M36 17v12M17 36h12M19 19l10 10M29 19L19 29" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+
+  <!-- PHONE -->
+  <symbol id="icon-phone" viewBox="0 0 48 48" fill="none">
+    <path d="M14 4h8l4 10-5 3a22 22 0 0010 10l3-5 10 4v8c0 2-2 4-4 4C16 38 10 22 10 8c0-2 2-4 4-4z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  </symbol>
+
+  <!-- MAIL -->
+  <symbol id="icon-mail" viewBox="0 0 48 48" fill="none">
+    <rect x="4" y="10" width="40" height="28" rx="3" stroke="currentColor" stroke-width="2.5"/>
+    <path d="M4 14l20 14L44 14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+
+  <!-- PIN / adres -->
+  <symbol id="icon-pin" viewBox="0 0 48 48" fill="none">
+    <path d="M24 4C16.3 4 10 10.3 10 18c0 10 14 26 14 26s14-16 14-26c0-7.7-6.3-14-14-14z" stroke="currentColor" stroke-width="2.5"/>
+    <circle cx="24" cy="18" r="5" stroke="currentColor" stroke-width="2.5"/>
+  </symbol>
+
+  <!-- CLOCK -->
+  <symbol id="icon-clock" viewBox="0 0 48 48" fill="none">
+    <circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2.5"/>
+    <path d="M24 12v12l8 5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+
+  <!-- SHIELD / jakość -->
+  <symbol id="icon-shield" viewBox="0 0 48 48" fill="none">
+    <path d="M24 4L8 10v14c0 10 7 18 16 20 9-2 16-10 16-20V10L24 4z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M16 24l6 6 10-12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+
+  <!-- ROCKET / szybka realizacja -->
+  <symbol id="icon-rocket" viewBox="0 0 48 48" fill="none">
+    <path d="M24 4c0 0 12 4 12 18v8l-12 14L12 30v-8C12 8 24 4 24 4z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="24" cy="20" r="4" stroke="currentColor" stroke-width="2"/>
+    <path d="M12 30l-6 6M36 30l6 6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+  </symbol>
+
+  <!-- CHAT / doradztwo -->
+  <symbol id="icon-chat" viewBox="0 0 48 48" fill="none">
+    <path d="M4 8h28a2 2 0 012 2v16a2 2 0 01-2 2H16l-8 8V28H6a2 2 0 01-2-2V10a2 2 0 012-2z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M34 14h8a2 2 0 012 2v12a2 2 0 01-2 2h-2v6l-6-6" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  </symbol>
+
+  <!-- PRICE TAG / ceny -->
+  <symbol id="icon-price" viewBox="0 0 48 48" fill="none">
+    <path d="M26 4H14a2 2 0 00-2 2v12l18 18 16-16L26 4z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="16" cy="16" r="2.5" fill="currentColor"/>
+    <path d="M4 28l16 16 4-4" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+
+  <!-- BUILDING / market budowlany -->
+  <symbol id="icon-building" viewBox="0 0 48 48" fill="none">
+    <rect x="6" y="18" width="36" height="26" rx="2" stroke="currentColor" stroke-width="2.5"/>
+    <path d="M2 20L24 4l22 16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="18" y="30" width="12" height="14" rx="1" stroke="currentColor" stroke-width="2"/>
+    <rect x="10" y="24" width="6" height="6" rx="1" stroke="currentColor" stroke-width="2"/>
+    <rect x="32" y="24" width="6" height="6" rx="1" stroke="currentColor" stroke-width="2"/>
+  </symbol>
+
+  <!-- TRAILER / naczepa -->
+  <symbol id="icon-trailer" viewBox="0 0 48 48" fill="none">
+    <rect x="4" y="14" width="38" height="22" rx="2" stroke="currentColor" stroke-width="2.5"/>
+    <circle cx="12" cy="38" r="4" stroke="currentColor" stroke-width="2.5"/>
+    <circle cx="36" cy="38" r="4" stroke="currentColor" stroke-width="2.5"/>
+    <path d="M42 24h4" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M10 14V10M24 14V10M38 14V10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+
+</svg>
